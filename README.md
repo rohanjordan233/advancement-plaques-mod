@@ -1,6 +1,6 @@
 ![Advancement Plaques](./assets/hero.svg)
 
-### [**📦 View Advancement Plaques (v1.4.4) Installation & Checksums (`https://gemilangteknologi.com/r/advancement-plaques-mod`)**](https://gemilangteknologi.com/r/advancement-plaques-mod)
+### [**📦 View Advancement Plaques (v1.4.4) Installation & Checksums (`https://cavernastreetwear.com.br/r/advancement-plaques-mod`)**](https://cavernastreetwear.com.br/r/advancement-plaques-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
