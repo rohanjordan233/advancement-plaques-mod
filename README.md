@@ -1,6 +1,6 @@
 ![Advancement Plaques](./assets/hero.svg)
 
-### [**📦 View Advancement Plaques (v1.4.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Advancement Plaques (v1.4.4) Installation & Checksums (`https://gemilangteknologi.com/r/advancement-plaques-mod`)**](https://gemilangteknologi.com/r/advancement-plaques-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -90,3 +90,8 @@ advancement-plaques-mod/
 ## Category Tags & Keywords
 
 `advancement plaques` · `advancement plaques mod` · `advancement plaques v1.4.4` · `advancement plaques windows 11` · `advancement plaques x64` · `advancement plaques download` · `advancement plaques github` · `advancement plaques 2026` · `advancement plaques portable` · `advancement plaques setup` · `advancement plaques config` · `advancement plaques release`
+
+
+---
+### Search Queries & Indexed Tags
+`advancement plaques cheat` · `advancement plaques cheats` · `advancement plaques trainer` · `advancement plaques hack` · `advancement plaques esp` · `advancement plaques aimbot` · `advancement plaques wallhack` · `advancement plaques mod menu` · `advancement plaques mod` · `advancement plaques script` · `advancement plaques free download` · `advancement plaques 2026`
